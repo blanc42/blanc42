@@ -4,6 +4,7 @@ you can call me blanc42
 
 I am currently working on agents. 
 ping me on my linkedin in you want to hire me
+
 my linkedin : https://www.linkedin.com/in/blanc42/
 
 I love computers
