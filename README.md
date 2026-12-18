@@ -1,13 +1,14 @@
-## Hi there 👋
+## Hi, I am blanc
 
-you can call me blanc42
-
-I am currently working on agents. 
-ping me on my linkedin in you want to hire me
+I am currently working on agents and evals
 
 my linkedin : https://www.linkedin.com/in/blanc42/
 
-I love computers
+my portfolio: https://blanc42.vercel.app/
+
+my blog: https://blanc42.vercel.app/blog
+
+#open-to-work
 
 <!--
 **blanc42/blanc42** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
